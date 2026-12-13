@@ -1,0 +1,6 @@
+.localtool/
+*.exe
+*.obj
+*.pdb
+__pycache__/
+tmp/

@@ -1,0 +1,3 @@
+proof/check.cpp -text
+proof/certificate.json -text
+proof/extra.json -text

@@ -1,0 +1,13 @@
+Archive SHA-256 5e89bd6c613b64d60a439a2f0bcb0f2db67ef04f484a3d75a76a3a2ccc6a7155
+58_s94c.log 5bfdfb9cadf6cad9932456bc0575aa6b7b5b4f5ad2230d93d2cadecdced3ffde PASS n=94 cases=2931513159141
+58_s97d.log 4d4fe76540948489df6e76e21aa027956b31b8b56580f8c234a1ffcd4106e2d2 PASS n=97 cases=1033783889308
+BUNDLE FILES OK 187
+HASH OK conditional.sha256 5
+HASH OK 59_inputs.sha256 48
+HASH OK references.sha256 6
+SIGNATURES OK 53447 1340 6 6
+RUN python.exe -B run37.py --old legacy --cuts cuts --threads 4 --logs-only
+1..144 logs/hashes only: not reexecuted in this mode
+RUN python.exe -B 59R_verify.py
+65..84 and A+B: log inventory only
+LOGS AND HASHES ONLY; NO PROOF REEXECUTED

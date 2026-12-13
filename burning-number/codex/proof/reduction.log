@@ -1,0 +1,31 @@
+Single spectra 410 paired spectra 47
+Direct plans 525 including 50 with a choice
+Additional local tests 124
+195 vertex trees, one-edge cut smaller orders 31 [51, 54, 55, 56, 60, 64, 65, 66, 68, 69, 70, 71, 72, 74, 75, 78, 79, 80, 83, 84, 86, 87, 88, 89, 90, 92, 93, 94, 95, 96, 97]
+Two-edge cut order triples at 195 and 196 vertices 741 481
+Signatures after cuts 2016
+Rebuilt base
+Rebuilt fine
+Rebuilt 91
+Rebuilt 85
+Rebuilt 73
+Rebuilt 57
+Rebuilt 62
+Rebuilt 76
+Rebuilt target91
+Rebuilt target82
+Pass base anchor 0 duplicate 0 input 2016 left 23
+After base [(0, 14, 14, 14, 14, 14, 14, 14, 14, 82), (0, 16, 16, 16, 61, 85), (0, 16, 29, 29, 29, 91), (0, 16, 40, 46, 46, 46), (0, 16, 42, 42, 42, 52), (0, 18, 42, 42, 42, 50), (0, 18, 57, 57, 62), (0, 20, 36, 46, 46, 46), (0, 23, 57, 57, 57), (0, 24, 24, 73, 73), (0, 38, 38, 38, 38, 42), (2, 16, 57, 57, 62), (2, 21, 57, 57, 57), (3, 15, 57, 57, 62), (3, 20, 57, 57, 57), (4, 19, 57, 57, 57), (4, 20, 85, 85), (4, 57, 57, 76), (5, 18, 57, 57, 57), (8, 16, 85, 85), (9, 15, 85, 85), (10, 46, 46, 46, 46), (12, 91, 91)]
+Pass 91 anchor 91 duplicate 1 input 1 left 0
+Pass 91 anchor 91 duplicate 0 input 1 left 1
+Pass 85 anchor 85 duplicate 1 input 3 left 0
+Pass 85 anchor 85 duplicate 0 input 1 left 0
+Pass 73 anchor 73 duplicate 1 input 1 left 0
+Pass 57 anchor 57 duplicate 1 input 9 left 2
+Pass 62 anchor 62 duplicate 0 input 1 left 0
+Pass 76 anchor 76 duplicate 0 input 1 left 0
+Pass fine anchor 0 duplicate 0 input 8 left 2
+Before targeted restrictions [(0, 14, 14, 14, 14, 14, 14, 14, 14, 82), (0, 16, 29, 29, 29, 91)]
+Pass target91 anchor -91 duplicate 0 input 1 left 0
+Pass target82 anchor -82 duplicate 0 input 1 left 0
+PASS 195 conditional on the standard square orders through 169. No claim for all orders.
