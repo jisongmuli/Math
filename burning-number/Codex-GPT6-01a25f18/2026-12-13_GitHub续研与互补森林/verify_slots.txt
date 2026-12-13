@@ -1,0 +1,9 @@
+All m = 1..100 and t = 0..m
+odd shifts 5150
+even shifts 171600
+supplement ranks 89525
+Hall deficiency 82075
+graded obstruction 1646547
+single-tree extraction 4608
+remaining lower bounds 520528
+PASS
