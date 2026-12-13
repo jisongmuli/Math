@@ -1,0 +1,3 @@
+12: unlabelled trees through 12 vertices: 986
+12: full-width boundary cases, standard / positive / gapped tables: 960
+12: actual blocks by type: {'ordinary nonempty': 3217, 'short': 4154, 'long: first=0,natural=0': 2638, 'long: first=0,natural=1': 309, 'long: first=1,natural=0': 324, 'long: first=1,natural=1': 10}

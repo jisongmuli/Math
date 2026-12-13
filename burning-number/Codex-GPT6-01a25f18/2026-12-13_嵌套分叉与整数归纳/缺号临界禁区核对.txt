@@ -1,0 +1,1 @@
+14: odd tables, obstacle-search nodes, actual obstructions: 112 147064 203

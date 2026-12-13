@@ -1,0 +1,3 @@
+06 arithmetic boundary substitutions m=3..300: 178204
+07 exact extension: positive-deficient inputs, vectors, feasible, feasible with two tips: 345 23675 1747 1048
+08 double arms: cases, nonvacuous local witnesses: 6817 17

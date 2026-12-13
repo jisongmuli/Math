@@ -1,0 +1,19 @@
+expensive, handled at center: [(12, -1, 4, 31, 31, 21, 21), (12, 0, 4, 31, 31, 20, 20)]
+ordinary, PASS five smallest: 18526
+q=11 initial size lists=3284 geometric cases=3 PASS
+q=12 initial size lists=4723 geometric cases=4 PASS
+q=13 initial size lists=6561 geometric cases=3 PASS
+q=14 initial size lists=9027 geometric cases=3 PASS
+q=15 initial size lists=12081 geometric cases=3 PASS
+q=16 initial size lists=16048 geometric cases=3 PASS
+q=17 initial size lists=20840 geometric cases=3 PASS
+q=18 initial size lists=26908 geometric cases=3 PASS
+q=19 initial size lists=34102 geometric cases=3 PASS
+q=20 initial size lists=43002 geometric cases=3 PASS
+q=21 initial size lists=53415 geometric cases=3 PASS
+q=22 initial size lists=66043 geometric cases=3 PASS
+q=23 initial size lists=80648 geometric cases=3 PASS
+q=24 initial size lists=98072 geometric cases=3 PASS
+q=25 initial size lists=118032 geometric cases=3 PASS
+q=26 initial size lists=141490 geometric cases=3 PASS
+mixed, PASS initial size lists: 734276

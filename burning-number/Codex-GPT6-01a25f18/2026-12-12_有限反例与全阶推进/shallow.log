@@ -1,0 +1,6 @@
+PASS H=1, k=25..34
+PASS H=2, k=50..67
+PASS H=3, k=75..100
+PASS H=5, k=125..166
+PASS H=8, k=200..265
+PASS 486 height lists

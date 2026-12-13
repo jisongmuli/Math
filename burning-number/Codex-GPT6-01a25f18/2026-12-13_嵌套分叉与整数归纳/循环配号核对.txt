@@ -1,0 +1,1 @@
+17: tables / groups / skipped collisions / actual groups checked: 9954 531354 24170 180

@@ -1,0 +1,67 @@
+F1 parent=[-1, 0] ordered=1 canonical=1 calls=0 worstTrials=0 replays=1 fallback=0
+F2 parent=[-1, 0, 0, 0] ordered=5886 canonical=1008 calls=0 worstTrials=0 replays=1019 fallback=0
+F3 parent=[-1, 0, 0, 0, 0] ordered=152096 canonical=6936 calls=0 worstTrials=0 replays=6940 fallback=0
+F4 parent=[-1, 0, 0, 0, 1, 1] ordered=2225895 canonical=582736 calls=0 worstTrials=0 replays=584376 fallback=0
+F5 parent=[-1, 0, 0, 0, 0, 0] ordered=2225895 canonical=23212 calls=0 worstTrials=0 replays=23216 fallback=0
+F6 parent=[-1, 0, 0, 0, 0, 1, 1] ordered=18474840 canonical=1755702 calls=0 worstTrials=0 replays=1755728 fallback=0
+F7 parent=[-1, 0, 0, 0, 0, 0, 0] ordered=18474840 canonical=41134 calls=0 worstTrials=0 replays=41145 fallback=0
+F8 parent=[-1, 0, 0, 0, 0, 1, 1, 1] ordered=82598880 canonical=3020886 calls=0 worstTrials=0 replays=3022526 fallback=0
+F9 parent=[-1, 0, 0, 0, 1, 1, 4, 4] ordered=82598880 canonical=22672408 calls=0 worstTrials=0 replays=22701333 fallback=0
+F10 parent=[-1, 0, 0, 0, 0, 0, 1, 1] ordered=82598880 canonical=2366949 calls=0 worstTrials=0 replays=2366975 fallback=0
+F11 parent=[-1, 0, 0, 0, 0, 0, 0, 0] ordered=82598880 canonical=40340 calls=0 worstTrials=0 replays=40351 fallback=0
+F12 parent=[-1, 0, 0, 0, 0, 1, 1, 5, 5] ordered=177100560 canonical=19157874 calls=0 worstTrials=0 replays=19161038 fallback=0
+F13 parent=[-1, 0, 0, 0, 0, 0, 1, 1, 1] ordered=177100560 canonical=2178136 calls=0 worstTrials=0 replays=2178397 fallback=0
+F14 parent=[-1, 0, 0, 0, 0, 1, 1, 2, 2] ordered=177100560 canonical=26970840 calls=0 worstTrials=0 replays=26974004 fallback=0
+F15 parent=[-1, 0, 0, 0, 0, 0, 0, 1, 1] ordered=177100560 canonical=1469120 calls=0 worstTrials=0 replays=1469146 fallback=0
+F16 parent=[-1, 0, 0, 0, 0, 0, 0, 0, 0] ordered=177100560 canonical=22122 calls=0 worstTrials=0 replays=22148 fallback=0
+F17 parent=[-1, 0, 0, 0, 1, 1, 2, 2, 4, 4] ordered=145008513 canonical=43928874 calls=0 worstTrials=0 replays=44153081 fallback=0
+F18 parent=[-1, 0, 0, 0, 0, 0, 1, 1, 6, 6] ordered=145008513 canonical=5753770 calls=0 worstTrials=0 replays=5753796 fallback=0
+F19 parent=[-1, 0, 0, 0, 0, 0, 1, 1, 1, 1] ordered=145008513 canonical=737633 calls=0 worstTrials=0 replays=738250 fallback=0
+F20 parent=[-1, 0, 0, 0, 0, 1, 1, 5, 5, 5] ordered=145008513 canonical=7042850 calls=0 worstTrials=0 replays=7045235 fallback=0
+F21 parent=[-1, 0, 0, 0, 0, 1, 1, 1, 5, 5] ordered=145008513 canonical=9665334 calls=0 worstTrials=0 replays=9668153 fallback=0
+F22 parent=[-1, 0, 0, 0, 0, 0, 0, 1, 1, 1] ordered=145008513 canonical=638458 calls=0 worstTrials=0 replays=638719 fallback=0
+F23 parent=[-1, 0, 0, 0, 1, 1, 4, 4, 5, 5] ordered=145008513 canonical=24140754 calls=0 worstTrials=0 replays=24163603 fallback=0
+F24 parent=[-1, 0, 0, 0, 0, 0, 1, 1, 2, 2] ordered=145008513 canonical=9665334 calls=0 worstTrials=0 replays=9665951 fallback=0
+F25 parent=[-1, 0, 0, 0, 0, 0, 0, 0, 1, 1] ordered=145008513 canonical=402869 calls=0 worstTrials=0 replays=402895 fallback=0
+F26 parent=[-1, 0, 0, 0, 0, 0, 0, 0, 0, 0] ordered=145008513 canonical=6615 calls=0 worstTrials=0 replays=6632 fallback=0
+F27 parent=[-1, 0, 0, 0, 0, 1, 1, 5, 5, 7, 7] ordered=28048800 canonical=4167543 calls=0 worstTrials=0 replays=4167963 fallback=0
+F28 parent=[-1, 0, 0, 0, 0, 1, 1, 2, 2, 5, 5] ordered=28048800 canonical=5454280 calls=0 worstTrials=0 replays=5456737 fallback=0
+F29 parent=[-1, 0, 0, 0, 0, 0, 0, 1, 1, 7, 7] ordered=28048800 canonical=512835 calls=0 worstTrials=0 replays=512861 fallback=0
+F30 parent=[-1, 0, 0, 0, 0, 0, 1, 1, 6, 6, 6] ordered=28048800 canonical=675099 calls=0 worstTrials=0 replays=675125 fallback=0
+F31 parent=[-1, 0, 0, 0, 0, 0, 1, 1, 1, 6, 6] ordered=28048800 canonical=890497 calls=0 worstTrials=0 replays=890523 fallback=0
+F32 parent=[-1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1] ordered=28048800 canonical=79009 calls=0 worstTrials=0 replays=79035 fallback=0
+F33 parent=[-1, 0, 0, 0, 0, 1, 1, 1, 5, 5, 5] ordered=28048800 canonical=1049058 calls=0 worstTrials=0 replays=1050205 fallback=0
+F34 parent=[-1, 0, 0, 0, 0, 1, 1, 5, 5, 6, 6] ordered=28048800 canonical=2400369 calls=0 worstTrials=0 replays=2401588 fallback=0
+F35 parent=[-1, 0, 0, 0, 0, 0, 1, 1, 1, 2, 2] ordered=28048800 canonical=1049058 calls=0 worstTrials=0 replays=1049319 fallback=0
+F36 parent=[-1, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1] ordered=28048800 canonical=65023 calls=0 worstTrials=0 replays=65049 fallback=0
+F37 parent=[-1, 0, 0, 0, 0, 1, 1, 2, 2, 3, 3] ordered=28048800 canonical=5454280 calls=0 worstTrials=0 replays=5456759 fallback=0
+F38 parent=[-1, 0, 0, 0, 0, 0, 0, 1, 1, 2, 2] ordered=28048800 canonical=890497 calls=0 worstTrials=0 replays=890523 fallback=0
+F39 parent=[-1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1] ordered=28048800 canonical=42084 calls=0 worstTrials=0 replays=42136 fallback=0
+F40 parent=[-1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] ordered=28048800 canonical=984 calls=0 worstTrials=0 replays=1001 fallback=0
+F41 parent=[-1, 0, 0, 0, 0, 1, 1, 5, 5, 7, 7, 7] ordered=352716 canonical=43113 calls=0 worstTrials=0 replays=43132 fallback=0
+F42 parent=[-1, 0, 0, 0, 0, 1, 1, 2, 2, 5, 5, 5] ordered=352716 canonical=51831 calls=0 worstTrials=0 replays=51857 fallback=0
+F43 parent=[-1, 0, 0, 0, 0, 1, 1, 1, 2, 2, 5, 5] ordered=352716 canonical=62128 calls=0 worstTrials=0 replays=62171 fallback=0
+F44 parent=[-1, 0, 0, 0, 1, 1, 2, 2, 4, 4, 8, 8] ordered=352716 canonical=149534 calls=0 worstTrials=0 replays=149889 fallback=0
+F45 parent=[-1, 0, 0, 0, 0, 0, 1, 1, 6, 6, 8, 8] ordered=352716 canonical=39418 calls=0 worstTrials=0 replays=39422 fallback=0
+F46 parent=[-1, 0, 0, 0, 0, 1, 1, 2, 2, 2, 5, 5] ordered=352716 canonical=51831 calls=0 worstTrials=0 replays=51837 fallback=0
+F47 parent=[-1, 0, 0, 0, 1, 1, 2, 2, 4, 4, 5, 5] ordered=352716 canonical=96624 calls=0 worstTrials=0 replays=97253 fallback=0
+F48 parent=[-1, 0, 0, 0, 0, 0, 1, 1, 2, 2, 6, 6] ordered=352716 canonical=51831 calls=0 worstTrials=0 replays=51857 fallback=0
+F49 parent=[-1, 0, 0, 0, 0, 0, 0, 0, 1, 1, 8, 8] ordered=352716 canonical=7474 calls=0 worstTrials=0 replays=7485 fallback=0
+F50 parent=[-1, 0, 0, 0, 0, 0, 0, 1, 1, 7, 7, 7] ordered=352716 canonical=9064 calls=0 worstTrials=0 replays=9068 fallback=0
+F51 parent=[-1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 7, 7] ordered=352716 canonical=11108 calls=0 worstTrials=0 replays=11112 fallback=0
+F52 parent=[-1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1] ordered=352716 canonical=1683 calls=0 worstTrials=0 replays=1687 fallback=0
+F53 parent=[-1, 0, 0, 0, 0, 0, 1, 1, 6, 6, 6, 6] ordered=352716 canonical=9572 calls=0 worstTrials=0 replays=9576 fallback=0
+F54 parent=[-1, 0, 0, 0, 0, 0, 1, 1, 1, 6, 6, 6] ordered=352716 canonical=12932 calls=0 worstTrials=0 replays=12958 fallback=0
+F55 parent=[-1, 0, 0, 0, 0, 0, 1, 1, 6, 6, 7, 7] ordered=352716 canonical=24966 calls=0 worstTrials=0 replays=24970 fallback=0
+F56 parent=[-1, 0, 0, 0, 0, 0, 1, 1, 1, 1, 6, 6] ordered=352716 canonical=12932 calls=0 worstTrials=0 replays=12936 fallback=0
+F57 parent=[-1, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1] ordered=352716 canonical=1619 calls=0 worstTrials=0 replays=1645 fallback=0
+F58 parent=[-1, 0, 0, 0, 0, 1, 1, 5, 5, 5, 6, 6] ordered=352716 canonical=27384 calls=0 worstTrials=0 replays=27410 fallback=0
+F59 parent=[-1, 0, 0, 0, 0, 0, 1, 1, 1, 2, 2, 2] ordered=352716 canonical=14256 calls=0 worstTrials=0 replays=14282 fallback=0
+F60 parent=[-1, 0, 0, 0, 0, 1, 1, 1, 5, 5, 6, 6] ordered=352716 canonical=51831 calls=0 worstTrials=0 replays=51857 fallback=0
+F61 parent=[-1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 2, 2] ordered=352716 canonical=12932 calls=0 worstTrials=0 replays=12936 fallback=0
+F62 parent=[-1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1] ordered=352716 canonical=1420 calls=0 worstTrials=0 replays=1433 fallback=0
+F63 parent=[-1, 0, 0, 0, 0, 0, 1, 1, 2, 2, 3, 3] ordered=352716 canonical=62128 calls=0 worstTrials=0 replays=62154 fallback=0
+F64 parent=[-1, 0, 0, 0, 0, 0, 0, 0, 1, 1, 2, 2] ordered=352716 canonical=11108 calls=0 worstTrials=0 replays=11134 fallback=0
+F65 parent=[-1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1] ordered=352716 canonical=1072 calls=0 worstTrials=0 replays=1078 fallback=0
+F66 parent=[-1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] ordered=352716 canonical=56 calls=0 worstTrials=0 replays=60 fallback=0
+PASS skeletons=66 ordered=3109396719 canonical=205842358

@@ -1,0 +1,7 @@
+independent DP check 4 all 15 orders
+PASS 4 orders 15 rows 75 scale 2 tests 18
+independent DP check 5 all 24 orders
+PASS 5 orders 24 rows 476 scale 1 tests 26
+independent DP check 6 all 35 orders
+PASS 6 orders 35 rows 3479 scale 2 tests 58
+PASS 7 orders 48 rows 29634 scale 1 tests 50

@@ -1,0 +1,9 @@
+pending0.txt 242773
+pending1.txt 169716
+left96.txt 22563
+leftfine.txt 16966
+leftpre.txt 16966
+merged.dat 4569
+final.dat 3055
+Long branches {2: 76, 3: 1064, 4: 1682, 5: 203, 6: 17, 7: 2, 8: 8, 9: 3}
+Archive counts and subset checks PASS.

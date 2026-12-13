@@ -1,0 +1,4 @@
+unsplit blocks 6 2 300
+unsplit blocks 10 3 59640
+extra phase boxes 28 6 18
+extra phase boxes 36 7 331

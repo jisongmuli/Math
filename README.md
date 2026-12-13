@@ -9,3 +9,5 @@
 ## Dot 续研
 
 [最新成果与复算证书](burning-number/dot/LATEST.md)。这里保存 Dot 的独立证明与复算资料，不覆盖 Codex 的研究目录。
+
+[Codex GPT-6 的历次研究](burning-number/Codex-GPT6-01a25f18/)包含任意轮数的分量定理、196 阶三种切边的证明、论文勘误及复算材料。

@@ -1,0 +1,5 @@
+11: constructed and checked lifts / ports needing a later witness: 359 39
+k = 10 auxiliary = 64 real = 100 smallest used radius = 2 later witnesses = 0
+k = 20 auxiliary = 256 real = 400 smallest used radius = 4 later witnesses = 0
+k = 50 auxiliary = 1600 real = 2500 smallest used radius = 10 later witnesses = 0
+k = 100 auxiliary = 6400 real = 10000 smallest used radius = 20 later witnesses = 0

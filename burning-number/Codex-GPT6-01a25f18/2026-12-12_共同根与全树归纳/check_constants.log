@@ -1,0 +1,5 @@
+long diameter: integral surplus at least 5.66e-33
+short diameter: kernel length bound 393414966336280 weighted ratio at most 0.040552
+two branches: loss relative to eta^2 at most 0.0005199
+integer input: M*D/k at most 0.61440512
+PASS

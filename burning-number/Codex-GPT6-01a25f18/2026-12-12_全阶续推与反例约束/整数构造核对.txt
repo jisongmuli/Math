@@ -1,0 +1,4 @@
+04: 5000 interval and jump tests passed
+05: admissible schedules checked, {'early': 26, 'late': 408}
+06: 5446 unlabelled trees through 14 vertices; 752 nontrivial walk checks
+07: 320 packet assignments, including repeated and mixed sizes, passed

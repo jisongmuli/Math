@@ -1,0 +1,3 @@
+10: inputs, feasible, lost by single-diameter path, single-diameter path feasible, two-attachment inputs: 870 103 52 36 291
+10: elementary lifted instances paid using high labels only: 57
+rooted non-path test inputs: 290

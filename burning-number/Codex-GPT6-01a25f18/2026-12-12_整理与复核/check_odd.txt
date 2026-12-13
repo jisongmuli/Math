@@ -1,0 +1,11 @@
+Python 3.14.2 NetworkX 3.6.1
+n range 2..16; D=2k+1; n<=k^2; min_radius=1 if n<k^2
+nonisomorphic trees scanned: 32507
+k=3 min_radius=0 checked=3
+k=3 min_radius=1 checked=1
+k=4 min_radius=0 checked=3303
+k=4 min_radius=1 checked=1509
+k=5 min_radius=1 checked=871
+k=6 min_radius=1 checked=54
+k=7 min_radius=1 checked=1
+validated: 5742

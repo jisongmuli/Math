@@ -1,0 +1,66 @@
+n=96 spectrum=2,4,7,8,11,13,
+e=1 F=1 G=1 ops=1 hits=1 time=0.001834
+e=2 F=1 G=1 ops=3 hits=2 time=0.002123
+e=3 F=1 G=1 ops=5 hits=3 time=0.002427
+e=4 F=1 G=1 ops=8 hits=4 time=0.00253
+e=5 F=3 G=1 ops=11 hits=7 time=0.002597
+e=6 F=3 G=3 ops=19 hits=10 time=0.002706
+e=7 F=3 G=3 ops=29 hits=13 time=0.002768
+e=8 F=3 G=3 ops=42 hits=16 time=0.002833
+e=9 F=7 G=3 ops=57 hits=23 time=0.002922
+e=10 F=7 G=7 ops=83 hits=30 time=0.002991
+e=11 F=7 G=7 ops=113 hits=37 time=0.00306
+e=12 F=7 G=7 ops=156 hits=44 time=0.003182
+e=13 F=7 G=7 ops=203 hits=51 time=0.003249
+e=14 F=13 G=7 ops=263 hits=64 time=0.003324
+e=15 F=20 G=13 ops=347 hits=84 time=0.00341
+e=16 F=20 G=20 ops=472 hits=104 time=0.003499
+e=17 F=28 G=20 ops=622 hits=132 time=0.003617
+e=18 F=28 G=28 ops=822 hits=160 time=0.003721
+e=19 F=35 G=28 ops=1043 hits=195 time=0.003835
+e=20 F=50 G=35 ops=1360 hits=250 time=0.003976
+e=21 F=57 G=50 ops=1761 hits=307 time=0.004163
+e=22 F=76 G=57 ops=2294 hits=387 time=0.004367
+e=23 F=97 G=76 ops=2957 hits=484 time=0.004611
+e=24 F=138 G=97 ops=3846 hits=627 time=0.004937
+e=25 F=149 G=138 ops=5015 hits=776 time=0.005319
+e=26 F=189 G=149 ops=6524 hits=968 time=0.005809
+e=27 F=228 G=189 ops=8439 hits=1204 time=0.006429
+e=28 F=278 G=227 ops=10885 hits=1504 time=0.00722
+e=29 F=349 G=277 ops=13902 hits=1869 time=0.008238
+e=30 F=436 G=347 ops=17935 hits=2313 time=0.009515
+e=31 F=624 G=434 ops=22877 hits=2953 time=0.011212
+e=32 F=841 G=620 ops=29621 hits=3890 time=0.01373
+e=33 F=1019 G=831 ops=38231 hits=4922 time=0.016738
+e=34 F=1201 G=1003 ops=49552 hits=6149 time=0.020737
+e=35 F=1434 G=1156 ops=63535 hits=7618 time=0.025823
+e=36 F=1601 G=1373 ops=81729 hits=9309 time=0.032353
+e=37 F=1736 G=1515 ops=104202 hits=11112 time=0.040211
+e=38 F=1861 G=1646 ops=132854 hits=13034 time=0.05016
+e=39 F=2098 G=1787 ops=167909 hits=15177 time=0.062749
+e=40 F=2518 G=2029 ops=212263 hits=17772 time=0.078791
+e=41 F=2812 G=2412 ops=266521 hits=20776 time=0.098982
+e=42 F=3121 G=2663 ops=335633 hits=24207 time=0.125
+e=43 F=3287 G=2855 ops=419148 hits=27594 time=0.173576
+e=44 F=3467 G=3003 ops=523147 hits=31190 time=0.213017
+e=45 F=3672 G=3249 ops=647068 hits=34998 time=0.26077
+e=46 F=3806 G=3419 ops=801693 hits=38945 time=0.3201
+e=47 F=4002 G=3442 ops=985756 hits=43105 time=0.391716
+e=48 F=3724 G=3462 ops=1215610 hits=47456 time=0.481587
+x=47 cases=917714628 time=0.488377
+x=46 cases=1898482768 time=0.495048
+x=45 cases=3070849552 time=0.504077
+x=44 cases=4337178236 time=0.515458
+x=43 cases=5785959643 time=0.526899
+x=42 cases=7318882487 time=0.539472
+x=41 cases=8963390703 time=0.561329
+x=40 cases=10632391607 time=0.57605
+x=39 cases=12264702743 time=0.608038
+x=38 cases=13819449139 time=0.630255
+x=37 cases=15526023939 time=0.647312
+x=36 cases=17126562851 time=0.664441
+x=35 cases=18681705737 time=0.691318
+x=34 cases=19771957924 time=0.708413
+x=33 cases=20632917138 time=0.727838
+x=32 cases=20939877092 time=0.737228
+PASS n=96 cases=20939877092

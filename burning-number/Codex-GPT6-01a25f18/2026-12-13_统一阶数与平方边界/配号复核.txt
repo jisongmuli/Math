@@ -1,0 +1,20 @@
+k 14 cumulative cases 6
+k 15 cumulative cases 12
+k 16 cumulative cases 19
+k 17 cumulative cases 26
+k 18 cumulative cases 34
+k 19 cumulative cases 42
+k 20 cumulative cases 51
+k 21 cumulative cases 60
+k 22 cumulative cases 70
+k 23 cumulative cases 80
+k 24 cumulative cases 91
+k 25 cumulative cases 102
+k 26 cumulative cases 114
+k 27 cumulative cases 126
+k 28 cumulative cases 139
+k 29 cumulative cases 152
+k 30 cumulative cases 166
+k 31 cumulative cases 180
+k 32 cumulative cases 195
+PASS 195

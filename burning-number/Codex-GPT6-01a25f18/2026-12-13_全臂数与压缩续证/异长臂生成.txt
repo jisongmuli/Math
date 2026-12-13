@@ -1,0 +1,4 @@
+k, p, layouts, witnesses 4 2 8 8
+k, p, layouts, witnesses 6 3 414 414
+k, p, layouts, witnesses 7 4 8250 8250
+k, p, layouts, witnesses 8 3 1800 1800

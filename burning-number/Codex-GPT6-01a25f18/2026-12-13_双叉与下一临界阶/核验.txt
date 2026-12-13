@@ -1,0 +1,21 @@
+OK 13 discounted edges
+OK 4 discounted edges in the mixed case
+OK edge lower bound
+OK forest and rank margins
+OK ordinary residual diameter
+OK two-step mixed end
+OK first low labels
+OK pair heights and capacity
+OK all side points outside a forbidden interval
+OK pruning subsegment
+OK two double cuts: shift all
+OK zero label transfer
+OK one single and one double
+OK depth classes
+OK 02 special center retains a suffix
+OK 02 ordinary center with small t
+OK 02 ordinary center changes side
+OK 05 displacement at simultaneous insertions
+OK 05 permitted missing label
+OK 05 early side obstruction
+Arithmetic only. Structural lemmas and all combinatorial constructions require the written proofs.

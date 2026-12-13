@@ -1,0 +1,5 @@
+PASS q=6   signatures=15
+PASS q=7   signatures=52
+PASS q=8   signatures=20
+PASS q=9   signatures=98
+PASS q=10   signatures=26

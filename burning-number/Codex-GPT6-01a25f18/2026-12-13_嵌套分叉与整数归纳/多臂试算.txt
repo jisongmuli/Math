@@ -1,0 +1,1 @@
+Balanced arm probes at F(S), 3..9 max radius, 3..6 labels: 1260

@@ -1,0 +1,6 @@
+sha256 44c8b205d5958336f9e4524e73a7ee3fa2d2471a5d1165ccc0c4f0eb6d7a690d
+direct 4 2 checked 20
+direct 6 3 checked 570
+direct 8 3 checked 5740
+direct 7 4 checked 5346
+verified parameter pairs {'cover': 4, 'phase': 53} phase boxes / actual covers {'cover': 11676, 'phase': 9795}

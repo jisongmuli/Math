@@ -1,0 +1,1 @@
+08/09: square-order examples with path, fork or irregular branches, direct propagation passed: 267
