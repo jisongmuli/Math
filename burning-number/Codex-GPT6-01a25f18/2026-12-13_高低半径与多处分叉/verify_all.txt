@@ -1,0 +1,6 @@
+PASS K=2 rows=4 boundary=2 lower=1 long=1 bounded=1 searchNodes=4
+PASS K=3 rows=15 boundary=23 lower=8 long=6 bounded=17 searchNodes=69
+PASS K=4 rows=68 boundary=501 lower=227 long=71 bounded=430 searchNodes=2005
+PASS K=5 rows=309 boundary=15734 lower=7198 long=981 bounded=14753 searchNodes=78731
+PASS K=6 rows=1428 boundary=652832 lower=302401 long=15752 bounded=637080 searchNodes=3917877
+PASS K=7 rows=6687 boundary=34187892 lower=15911812 long=284516 bounded=33903376 searchNodes=239333126

@@ -1,0 +1,1 @@
+PASS K=8 rows=31578 boundary=2182518735 lower=1019930110 long=5665948 bounded=2176852787 searchNodes=17460718342

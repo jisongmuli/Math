@@ -1,0 +1,12 @@
+tested budget boundary 2 1
+tested budget boundary 3 17
+tested budget boundary 4 430
+tested budget boundary 5 14753
+tested budget boundary 6 637080
+tested budget boundary 7 33903376
+long-row remainders 2 0 1
+long-row remainders 3 4 4
+long-row remainders 4 10 19
+long-row remainders 5 18 135
+long-row remainders 6 28 1153
+long-row remainders 7 40 11380

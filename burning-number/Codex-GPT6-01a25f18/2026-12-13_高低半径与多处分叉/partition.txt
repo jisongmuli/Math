@@ -1,0 +1,6 @@
+n 196 k 14 sizes [10, 10, 10, 10, 11, 40, 105] cuts ((0, 40), (81, 82), (104, 105), (127, 128), (150, 151), (172, 173))
+n 196 k 14 no such partition
+n 189 k 14 sizes [27, 27, 27, 27, 27, 27, 27] cuts ((161, 162), (134, 135), (107, 108), (80, 81), (53, 54), (26, 27))
+n 190 k 14 no such partition
+n 196 k 14 no such partition
+n 194 k 14 no such partition

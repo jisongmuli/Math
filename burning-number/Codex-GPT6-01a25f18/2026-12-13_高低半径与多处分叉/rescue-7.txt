@@ -1,0 +1,7 @@
+minimum=6
+PASS K=7 h=1 types=1 tables=1 refined=0 exact=0 calls=1
+PASS K=7 h=2 types=11 tables=36 refined=0 exact=0 calls=72
+PASS K=7 h=3 types=64 tables=1691 refined=0 exact=0 calls=5073
+PASS K=7 h=4 types=250 tables=46062 refined=0 exact=0 calls=184275
+PASS K=7 h=5 types=754 tables=725057 refined=2 exact=371 calls=3628363
+PASS K=7 h=6 types=1845 tables=8597319 refined=0 exact=0 calls=51586167

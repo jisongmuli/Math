@@ -1,0 +1,2 @@
+Theorem C, K=2..24, weakest allowed A: 7038 PASS
+K=12, prefix counts and demands: ([0, 0, 0, 1, 1, 1, 2, 2, 2, 2, 2, 3, 4], [9, 9, 6, 6, 5, 4, 2, 1, 1, 1])

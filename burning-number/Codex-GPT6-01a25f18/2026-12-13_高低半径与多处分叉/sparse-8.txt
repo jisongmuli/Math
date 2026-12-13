@@ -1,0 +1,8 @@
+minimum=11
+PASS K=8 h=1 types=1 tables=1 refined=0 exact=0 calls=1
+PASS K=8 h=2 types=11 tables=36 refined=0 exact=0 calls=72
+PASS K=8 h=3 types=66 tables=1772 refined=0 exact=0 calls=5316
+PASS K=8 h=4 types=280 tables=57017 refined=0 exact=0 calls=228068
+PASS K=8 h=5 types=960 tables=1164406 refined=0 exact=0 calls=5822394
+PASS K=8 h=6 types=2814 tables=19009664 refined=0 exact=0 calls=114060151
+PASS K=8 h=7 types=7342 tables=314831445 refined=0 exact=0 calls=2203833549
