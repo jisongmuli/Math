@@ -1,0 +1,13 @@
+{
+  "smallArith": 2210058,
+  "overflowBudget": 1251780,
+  "largePacket": 10782,
+  "treeCases": 5056,
+  "pairs": 83200,
+  "nearCases": 537,
+  "nearPairs": 4386,
+  "bridgePairs": 13227,
+  "sharedVertexCases": 3758,
+  "priceStrict": 12523,
+  "secondCells": 787
+}

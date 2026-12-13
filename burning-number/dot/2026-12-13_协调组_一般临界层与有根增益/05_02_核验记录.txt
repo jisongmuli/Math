@@ -1,0 +1,2 @@
+d=1..150; integer parameter checks=9249650; matching-choice checks=6930000; failures=0.
+仅核验数值不等式的有限样本与分段选择，非图枚举、非完整猜想证书。
