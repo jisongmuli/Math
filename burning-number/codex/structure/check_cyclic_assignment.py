@@ -1,4 +1,4 @@
-"""Symbolic checks for notes 30-31 and direct checks of fixed certificates.
+"""Symbolic checks for notes 30-32 and direct checks of fixed certificates.
 
 No search over tree orders, row tables, permutations or values of k.
 """
@@ -55,6 +55,23 @@ same("row total", 2*m*(3*m-1)+m*(m-1)+2*m**2, 3*m*(3*m-1))
 same("uniform excess", m*(12*m-3)+8*m**2-2*(3*m)**2, m*(2*m-3))
 
 
+# 32: costs, timing and a square-order family with nonconstant maxima.
+q = symbols("q")
+H = 12*q
+total = 4*q*10*q + 8*q*q
+same("last trigger", x + (K-1-v) - (K-1), x-v)
+same("clipped interval", t + L - (K-1-v), (t-(K-1)) + v + L)
+same("column increment", (D-d) - (t-d), D-t)
+same("equal maxima", K*v + K*(K-v+sigma), K*(K+sigma))
+same("two row values", total, H*4*q)
+same("row costs", 4*q*(H+3*10*q)+8*q*(H+3*q), 2*H**2)
+same("order", 4*q*3*(H+10*q)+8*q*3*(H+q), (2*H)**2)
+same("main criterion gap", (H-1)**2-H*(H-1-4*q), H*(4*q-1)+1)
+same("constant cap gap", total-H*(H-10*q), 24*q**2)
+same("cap rounded down", 4*q*(2*q-1)+8*q*(5*q+1)-4*q*H, 4*q)
+same("early margin", 4*q-((5*q+1)-(2*q-1)), q-2)
+
+
 def verify(rows, R, eta):
     solution = assign(rows, R, eta)
     if sorted(high for high, _ in solution) != list(range(R, R+len(rows))):
@@ -75,4 +92,6 @@ def verify(rows, R, eta):
 verify([[7, 9]]*4 + [[5]]*2 + [[6]]*4, 10, 0)
 assert 0 in verify([[2, 2], [2], [2]], 2, 1)
 verify([[5, 5, 5], [1, 5], [2], [1], [5], []], 6, 0)
-print(f"Notes 30-31: {len(checks)} symbolic identities and 3 fixed certificates OK.")
+# Section 5 of note 32, at its boundary q=2.
+verify([[20, 20]]*8 + [[2, 2]]*16, 24, 0)
+print(f"Notes 30-32: {len(checks)} symbolic identities and 4 fixed certificates OK.")

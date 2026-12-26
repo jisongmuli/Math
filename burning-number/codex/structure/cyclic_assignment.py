@@ -1,4 +1,4 @@
-"""Construct a high/low assignment under notes 30 (5) or 31 (3).
+"""Construct a high/low assignment under notes 30 (5), 31 (3), or 32 (2).
 
 Input is a list of rows of positive v values (empty rows allowed). Use
 assign(rows, R, eta), where R is the number of low radii. The default
@@ -82,6 +82,52 @@ def _order(delay, extra):
     return _prefix(front, upper, extra) + tail
 
 
+def _delayed_order(rows, slack):
+    """Note 32. Choose the cap by monotonicity and the cut by interval sums."""
+    k = len(rows)
+    table = [sorted(row, reverse=True) for row in rows]
+    b = [k - 1 - (row[0] if row else 0) for row in table]
+    target = max(0, sum(sum(row[1:]) for row in table) // k - slack)
+    lo, hi = 0, k - 1
+    while lo < hi:
+        mid = (lo + hi) // 2
+        if sum(min(a, mid) for a in b) < k * target:
+            lo = mid + 1
+        else:
+            hi = mid
+    cap = lo
+    lengths = [min(a, cap) for a in b]
+    maxima = {}
+    for row in table:
+        for j, v in enumerate(row[1:]):
+            maxima[j] = max(maxima.get(j, 0), v)
+    early = sum(max(0, cap - (k - 1 - v)) for v in maxima.values())
+    excess = sum(lengths) - k * target
+    if excess < 0 or early > target + slack:
+        raise ValueError("Neither sufficient inequality holds. Feasibility unknown.")
+    for i, length in enumerate(lengths):
+        removed = min(length, excess)
+        lengths[i] -= removed
+        excess -= removed
+    circle = _circle(lengths)
+    # A value v at position p contributes at cuts p-v+1, ..., p (cyclic).
+    delta = [0] * (k + 1)
+    for p, r in enumerate(circle):
+        for v in table[r][1:]:
+            left = p - v + 1
+            if left < 0:
+                delta[k + left] += 1
+                left = 0
+            delta[left] += 1
+            delta[p + 1] -= 1
+    active = 0
+    for cut in range(k):
+        active += delta[cut]
+        if active <= target + slack:
+            return circle[cut:] + circle[:cut]
+    raise AssertionError("No cut at or below the guaranteed bound")
+
+
 def assign(rows, R=None, eta=0):
     """Supply a certificate. A low radius of 0 is distinct from None."""
     h = len(rows)
@@ -98,7 +144,10 @@ def assign(rows, R=None, eta=0):
         removed = min(e, slack)
         extra[i] -= removed
         slack -= removed
-    order = _order(delay, extra)
+    if sum(delay) >= (h - 1) * (sum(extra) - 1):
+        order = _order(delay, extra)
+    else:
+        order = _delayed_order(rows, R + eta - h)
     assert sorted(order) == list(range(h))
     result = [None] * h
     tasks = []
